@@ -72,8 +72,7 @@ spice-route-restaurant/
 ├── images/               # Optimised SVG illustrations + logo + favicon
 │   ├── logo.svg, favicon.svg
 │   ├── hero-thali.svg, about-kitchen.svg
-│   └── dish-dosa.svg, dish-special.svg, dish-pavbhaji.svg, dish-pulav.svg
-├── screenshots/          # Visual documentation used in this README
+│   └── dosa.png, dosa (2).png, pav bhaji.png, pulav.png, pulav nor.png, mmix magic masala.png,indian dosa and pav bhaji feast.png, masala dosa.png, matka dosa.png, pav bhaji .png,signatur dosa.png
 └── README.md
 ```
 
