@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Spice Route Restaurant, Vadodara</title>
+  <meta name="description" content="Contact Spice Route in Vadodara: address, phone, email, opening hours and a contact form for questions and party orders.">
+  <meta name="theme-color" content="#2b1a12">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Spice Route home">
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span class="brand-name">Spice Route<span class="brand-tag">Dosa · Pulav · Pav Bhaji</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="nav-cta" href="booking.html">Book a Table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Contact Us</h1>
+      <p>Questions about the menu, party orders or feedback? Send us a message and we will reply within 24 hours.</p>
+    </div>
+  </section>
+  <div class="pattern-border" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <div class="container grid contact-layout">
+        <div class="form-card">
+          <h2 style="margin-bottom:1rem">Send us a message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-grid two">
+              <div class="field">
+                <label for="c-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-err">
+                <span class="error-msg" id="c-name-err"></span>
+              </div>
+              <div class="field">
+                <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="c-email-err">
+                <span class="error-msg" id="c-email-err"></span>
+              </div>
+              <div class="field">
+                <label for="c-phone">Mobile number <span class="hint">(optional)</span></label>
+                <input id="c-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" aria-describedby="c-phone-err">
+                <span class="error-msg" id="c-phone-err"></span>
+              </div>
+              <div class="field">
+                <label for="c-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                <select id="c-subject" name="subject" required aria-describedby="c-subject-err">
+                  <option value="">Choose a subject</option>
+                  <option value="general">General question</option>
+                  <option value="party">Party order / catering</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Something else</option>
+                </select>
+                <span class="error-msg" id="c-subject-err"></span>
+              </div>
+              <div class="field full">
+                <label for="c-message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="c-message" name="message" maxlength="600" placeholder="Write your message (at least 15 characters)…" required aria-describedby="message-count c-message-err"></textarea>
+                <span class="hint" id="message-count">0 / 500</span>
+                <span class="error-msg" id="c-message-err"></span>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit" style="margin-top:1rem;width:100%">Send Message</button>
+            <div class="form-banner" id="contact-banner" role="status" aria-live="polite" tabindex="-1"></div>
+          </form>
+        </div>
+
+        <aside class="form-card" aria-label="Contact details and opening hours">
+          <h2 style="font-size:1.3rem;margin-bottom:1rem">Visit or call us</h2>
+          <ul class="info-list">
+            <li><span class="icon" aria-hidden="true">📍</span><span><strong>Address</strong><br>Ground Floor, Food Plaza, Race Course Road, Vadodara, Gujarat 390007</span></li>
+            <li><span class="icon" aria-hidden="true">📞</span><span><strong>Phone / Party orders</strong><br><a href="tel:+919000000000">+91 90000 00000</a></span></li>
+            <li><span class="icon" aria-hidden="true">✉️</span><span><strong>Email</strong><br><a href="mailto:hello@spiceroute.example">hello@spiceroute.example</a></span></li>
+          </ul>
+          <h3 style="margin-top:1.5rem">Opening hours</h3>
+          <p style="margin-top:.5rem"><span class="status-badge" data-open-status role="status">Checking opening hours…</span></p>
+          <table class="hours-table">
+            <caption class="visually-hidden">Weekly opening hours</caption>
+            <tbody id="hours-body"></tbody>
+          </table>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pattern-border" aria-hidden="true"></div>
+    <div class="container footer-grid" style="padding-top:2rem">
+      <div>
+        <h2>Spice Route</h2>
+        <p>Crisp dosas, buttery pav bhaji and fragrant pulav, freshly made for families, friends and parties in Vadodara.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="menu.html#dosa">Dosa (45+ varieties)</a></li>
+          <li><a href="menu.html#pav-bhaji">Pav Bhaji</a></li>
+          <li><a href="menu.html#pulav">Pulav</a></li>
+          <li><a href="booking.html">Party Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Visit Us</h2>
+        <address style="font-style:normal">
+          Ground Floor, Food Plaza,<br>Race Course Road, Vadodara,<br>Gujarat 390007<br>
+          <a href="tel:+919000000000">+91 90000 00000</a><br>
+          <a href="mailto:hello@spiceroute.example">hello@spiceroute.example</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span data-year>2026</span> Spice Route. Spice Route is a fictional restaurant created as a Week 4 web development project for The Developers Arena internship.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
