@@ -172,31 +172,7 @@ Each page loads only the scripts it needs, with `defer`:
 
 ---
 
-## 7. Visual Documentation
-
-| Home (desktop) | About (desktop) |
-|---|---|
-| ![Home page](screenshots/01-home-desktop.png) | ![About page](screenshots/02-about-desktop.png) |
-
-| Menu (desktop) | Menu – Pav Bhaji filter, sorted by price |
-|---|---|
-| ![Menu page](screenshots/03-menu-desktop.png) | ![Menu filter and sort](screenshots/04-menu-filter-sort.png) |
-
-| Booking form | Booking – validation errors |
-|---|---|
-| ![Booking page](screenshots/05-booking-desktop.png) | ![Booking validation](screenshots/06-booking-validation.png) |
-
-| Booking – confirmation with booking ID | Contact page |
-|---|---|
-| ![Booking success](screenshots/07-booking-success.png) | ![Contact page](screenshots/08-contact-desktop.png) |
-
-| Contact – success message | Home (mobile) | Mobile navigation | Menu (mobile) |
-|---|---|---|---|
-| ![Contact success](screenshots/09-contact-success.png) | ![Home mobile](screenshots/10-home-mobile.png) | ![Mobile nav](screenshots/11-mobile-nav-open.png) | ![Menu mobile](screenshots/12-menu-mobile.png) |
-
----
-
-## 8. Testing Evidence
+## 7. Testing Evidence
 
 ### Automated and functional test cases
 All tests below were run in Chromium (headless) at viewport widths of 375px, 768px and 1366px. **Result: 21 / 21 passed.**
@@ -232,7 +208,7 @@ All tests below were run in Chromium (headless) at viewport widths of 375px, 768
 
 ---
 
-## 9. Deployment Process
+## 8. Deployment Process
 
 ### Option A – GitHub Pages
 1. Create a new public repository on GitHub named `spice-route-restaurant`.
@@ -258,5 +234,5 @@ All tests below were run in Chromium (headless) at viewport widths of 375px, 768
 
 ---
 
-## 10. Technologies Used
+## 9. Technologies Used
 HTML5 · CSS3 (Grid, Flexbox, custom properties, media queries) · JavaScript ES6+ (DOM, events, localStorage, regular expressions) · SVG · Google Fonts · Visual Studio Code + Live Server · Chrome DevTools · Git & GitHub · GitHub Pages / Netlify
